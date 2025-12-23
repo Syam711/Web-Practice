@@ -1,0 +1,29 @@
+input[type]{
+    background-color: black;
+    color:white;
+}
+input[type="text"]{
+    background-color: yellow;
+    color:black;
+}
+input[placeholder ~= "Enter"]{
+    border-radius: 5px;
+    border: 2px solid black;
+    margin: 5px;
+}
+input[placeholder |= "ph"]{
+    background-color: aqua;
+    color: black;
+}
+input[placeholder ^= "Email"]{
+    background-color: aquamarine;
+    color:black;
+    border-radius: 5px;
+    border: 1px solid blue;
+}
+input[placeholder $= "address"]{
+    border: 2px dotted black;
+}
+input[placeholder *= "here"]{
+    font-size:26px;
+}

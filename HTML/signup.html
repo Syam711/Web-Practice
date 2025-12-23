@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up</title>
+</head>
+<body>
+    <form action="">
+        <label for="username">Username: </label>
+        <input type="text" id="username" placeholder="Enter User name" required>
+        <label for="pass">Password: </label>
+        <input type="password" id="pass" placeholder="Enter Password" required>
+        <button type="submit">Sign Up</button>
+        <div class="res"></div>
+        <a href="login.html">Log in</a>
+    </form>
+
+    <script>
+        let form = document.querySelector('form');
+        form.addEventListener('submit', (e)=>{
+            e.preventDefault();
+            let user = document.querySelector('#username').value;
+            let pass = document.querySelector('#pass').value;
+            let res = document.querySelector('.res')
+            if (localStorage.getItem(user)!=null){
+                res.innerHTML = `
+                    <p style = "color:red"> User already exists </p>
+                `
+                return;
+            }
+            localStorage.setItem(user, pass);
+            res.innerHTML = `
+                <p style = "color:green"> Sign Up successful. Use Username ${user} to log in </p>
+            `
+        })
+    </script>
+</body>
+</html>

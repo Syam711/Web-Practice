@@ -1,0 +1,32 @@
+/* #id1{
+    color:red;
+}
+
+#id2{
+    color:green;
+}
+
+.class1{
+    color: orange;
+}
+
+h1{
+    color: blue;
+} */
+
+/* ul{
+    list-style-type: none;
+}
+ul li{
+    color:green;
+} */
+/* targets adjacent sibling */
+/* ul + ol{
+    color:red;  
+} */
+
+/* targets all ol's after it */
+/* ul ~ ol{
+    color:blue;    
+} */
+

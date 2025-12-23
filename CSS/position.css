@@ -1,0 +1,185 @@
+/* body{
+    font-size: 30px;
+}
+#id0{
+    width: 50px;
+    height: 5vh;
+    background-color: brown;
+}
+#id1{
+    height: 20vh;
+    width: 100px;
+    background-color: blueviolet;
+    position: relative;
+    top: 100px;
+    left: 100px;
+    border: solid 1px black;
+}
+
+#id2{
+    height: 10vh;
+    width: 100%;
+    background-color: aqua;
+    position: sticky;
+    top: 0px;
+}
+
+#id3{
+    height: 20px;
+    width: 20px;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+} */
+
+/* #id1{
+    height: 200px;
+    width: 150px;
+    position:absolute;
+    left: 100px;
+    top: 100px;
+    background-color: aqua;
+    z-index: 5;
+}
+#id2{
+    height: 200px;
+    width: 150px;
+    position:absolute;
+    left: 300px;
+    top: 100px;
+    background-color: aquamarine;
+}
+#id3{
+    height: 200px;
+    width: 150px;
+    position:absolute;
+    left: 200px;
+    top: 225px;
+    background-color: bisque;
+}
+#id4{
+    height: 200px;
+    width: 150px;
+    position:absolute;
+    left: 100px;
+    top: 350px;
+    background-color: rgb(196, 217, 171);
+    z-index: -1;
+}
+#id5{
+    height: 200px;
+    width: 150px;
+    position:absolute;
+    left: 300px;
+    top: 350px;
+    background-color: rgb(196, 90, 163);
+} */
+
+#id11{
+    height: 200px;
+    width: 150px;
+    background-image: url("../Images/IMG_20230919_001559~2.jpg");
+    background-size: contain;
+    border: ridge 5px black;
+    box-shadow: -4px 4px 3px 3px #333;
+    position: absolute;
+    left: 300px;
+    top: 250px;
+}
+
+
+#id22{
+    height: 200px;
+    width: 150px;
+    background-image: url("../Images/IMG_20230919_001559~2.jpg");
+    background-size: contain;
+    border: ridge 5px black;
+    box-shadow: -4px 4px 3px 3px #333;
+    position: absolute;
+    left: 480px;
+    top: 150px;
+}
+
+#id33{
+    height: 200px;
+    width: 150px;
+    background-image: url("../Images/IMG_20230919_001559~2.jpg");
+    background-size: contain;
+    border: ridge 5px black;
+    box-shadow: -4px 4px 3px 3px #333;
+    position: absolute;
+    left: 480px;
+    top: 370px;
+    
+}
+#id44{
+    height: 150px;
+    width: 200px;
+    background-image: url("../Images/IMG_20230919_001559~2.jpg");
+    background-size: contain;
+    border: ridge 5px black;
+    box-shadow: -4px 4px 5px 3px #333;
+    position: absolute;
+    left: 660px;
+    top: 100px;
+}
+
+#id55{
+    height: 200px;
+    width: 200px;
+    background-image: url("../Images/IMG_20230919_001559~2.jpg");
+    background-size: contain;
+    border: ridge 5px black;
+    box-shadow: -4px 4px 3px 3px #333;
+    position: absolute;
+    left: 660px;
+    top: 270px;
+}
+
+#id66{
+    height: 150px;
+    width: 200px;
+    background-image: url("../Images/IMG_20230919_001559~2.jpg");
+    background-size: contain;
+    border: ridge 5px black;
+    box-shadow: -4px 4px 3px 3px #333;
+    position: absolute;
+    left: 660px;
+    top: 490px;
+}
+
+#id77{
+    height: 200px;
+    width: 150px;
+    background-image: url("../Images/IMG_20230919_001559~2.jpg");
+    background-size: contain;
+    border: ridge 5px black;
+    box-shadow: -4px 4px 3px 3px #333;
+    position: absolute;
+    left: 890px;
+    top: 150px;
+}
+
+#id88{
+    height: 200px;
+    width: 150px;
+    background-image: url("../Images/IMG_20230919_001559~2.jpg");
+    background-size: contain;
+    border: ridge 5px black;
+    box-shadow: -4px 4px 3px 3px #333;
+    position: absolute;
+    left: 890px;
+    top: 370px;
+}
+
+#id99{
+    height: 200px;
+    width: 150px;
+    background-image: url("../Images/IMG_20230919_001559~2.jpg");
+    background-size: contain;
+    border: ridge 5px black;
+    box-shadow: -4px 4px 3px 3px #333;
+    position: absolute;
+    left: 1070px;
+    top: 250px;
+}

@@ -1,0 +1,20 @@
+h1{
+    text-align:center;
+    text-shadow: 20px -20px 2px red;
+}
+
+p{  
+    text-align:justify;
+    text-align-last: center;
+    /* text-decoration: underline wavy 2px blue; */
+    text-transform: capitalize;
+    text-indent: 250px;
+    line-height:20px;
+    word-spacing:4px;
+    white-space: normal;
+
+}
+
+a{
+    text-decoration: none;
+}

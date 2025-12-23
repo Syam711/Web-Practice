@@ -1,0 +1,126 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+}
+
+/* div{
+    height: 300px;
+    width: 300px;
+    background-color: aqua;
+
+    transform: rotate(30deg);
+    transform: rotateX(45deg);
+    transform: rotateY(45deg);
+
+    transform: scale(1);
+    transform: scale(2);
+    transform: scaleX(2);
+    transform: scaleY(2);
+    transform: scale(0.5);
+
+    transform: skew(160deg);
+    transform: skewX(30deg);
+
+    transition: 2s 0s ease;
+}
+
+div:hover{
+    transform: rotateY(180deg);
+    background-color: green;
+} */
+
+div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    transform: rotateY(-40deg)
+}
+
+.ring1{
+    width: 400px;
+    height: 400px;
+    border: 1px solid black;
+    border-radius: 100%;
+}
+.ring2{
+    width: 300px;
+    height: 300px;
+    border: 1px solid black;
+    border-radius: 100%;
+}
+.ring3{
+    width: 200px;
+    height: 200px;
+    border: 1px solid black;
+    border-radius: 100%;
+}
+.ring4{
+    width: 100px;
+    height: 100px;
+    border: 1px solid black;
+    border-radius: 100%;
+}
+.ring5{
+    width: 30px;
+    height: 30px;
+    border: 1px solid black;
+    border-radius: 100%;
+}
+.ring6{
+    width: 1px;
+    height: 1px;
+    border: 1px solid black;
+    border-radius: 100%;
+}
+
+.bow{
+    height: 350px;
+    width: 3px;
+    background-color: red;
+    transform: skew(30deg) rotate(255deg);
+    position: relative;
+    left: 0px;
+}
+
+.feather1{
+    height: 15px;
+    width: 25px;
+    background-color: red;
+    transform: rotate(-200deg) skew(45deg);
+    position: relative;
+    left: -130px;
+    top: 30px;
+}
+
+.feather2{
+    height: 15px;
+    width: 25px;
+    background-color: red;
+    transform: rotate(-200deg) skew(-45deg);
+    position: relative;
+    left: -150px;
+    top: 43px;
+}
+
+.arrow{
+    position: absolute;
+    left: 625px;
+    top: 248px;
+    animation: tmp 0.5s 2s linear;
+}
+
+@keyframes tmp {
+    0%{
+        left: 500px;
+        top: 350px;
+    }
+    100%{
+        left: 625px;
+        top: 248px;
+    }
+}

@@ -1,0 +1,29 @@
+p::first-letter{
+    color:Green;
+    font-size: 30px;
+    font-family:'Times New Roman', Times, serif;
+}
+
+p::first-line{
+    color:red;
+    font-weight: bold;
+}
+
+p::before{
+    content: "";
+    content: url("");
+}
+p::after{
+    content: "";
+}
+
+p::selection{
+    background-color: red;
+    color:white;
+    font-size:40px;
+}
+
+li::marker{
+    font-family:fantasy;
+    color:blueviolet;
+}

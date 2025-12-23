@@ -1,0 +1,26 @@
+/* :root{
+    font-size: 16px;
+} */
+
+p{
+    font-size: 100mm;
+    font-size: 10cm;
+    font-size: 10in;
+    font-size: 10px;
+    font-size: 10pt;
+    font-size: 5pc;
+
+    background-color: aqua;
+    width: 10em;
+    height: 5em;
+    width: 10ex;
+    height: 5ex;
+    width: 10ch;
+    height: 5ch;
+    width: 10rem;
+    height: 5rem;
+    width: 10vw;
+    height: 10vh;
+    width: 100vmax;
+    height: 100vmin;
+}

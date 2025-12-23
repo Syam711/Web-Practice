@@ -1,0 +1,41 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+}
+
+.calender{
+    height: auto;
+    width: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    background-color: black;
+}
+
+.week{
+    height: 300px;
+    width: 250px;
+    background-color: red;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    transition: 0.5s linear;
+}
+.day{
+    font-size: 14px;
+}
+
+.date{
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.week:hover{
+
+    transform: scale(0.96);
+}

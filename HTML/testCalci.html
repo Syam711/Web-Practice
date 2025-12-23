@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual Calculator</title>
+    <link rel="stylesheet" href="../CSS/testCalci.css">
+</head>
+<body>
+        <label for="a">Enter a : </label>
+        <input type="number" id="a" required><br>
+        <span>Enter b : </span>
+        <input type="number" id="b" required><br>
+        <span>Select operation</span>
+        <select name="operation" id="operation" required>
+            <option value="" disabled hidden selected>-- select --</option>
+            <option value="add">Addition</option>
+            <option value="sub">Substraction</option>
+            <option value="mul">Multiplication</option>
+            <option value="div">Division</option>
+        </select>
+        <br>
+        <button onclick="calculate()">Calculate</button>
+        <div class="result">
+            <h3>Result : </h3>
+            <div class="res"></div>
+        </div>
+    
+    <script src="../JavaScript/testCalci.js"></script>
+</body>
+</html>

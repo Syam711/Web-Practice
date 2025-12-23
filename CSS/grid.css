@@ -1,0 +1,80 @@
+body{
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    height: 400px;
+    width: 400px;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    background-color: brown; 
+}
+
+
+.cell1{
+    /* grid-column-start: 1;
+    grid-column-end: 3;
+    grid-row-start:1;
+    grid-row-end:2; */
+    grid-area: 1/1/2/3;
+    background-color: aqua;
+}
+.cell2{
+    /* grid-column-start: 3;
+    grid-column-end: 4;
+    grid-row-start: 1;
+    grid-row-end: 2; */
+    grid-area: 1/3/2/4;
+    background-color: blue;
+}
+.cell3{
+    /* grid-column-start: 1;
+    grid-column-end: 2;
+    grid-row-start: 2;
+    grid-row-end: 4; */
+    grid-area: 2/1/4/2;
+    background-color: aquamarine;
+}
+.cell4{
+    /* grid-column-start: 2;
+    grid-column-end: 3;
+    grid-row-start: 2;
+    grid-row-end: 3; */
+    grid-area: 2/2/3/3;
+    background-color: blueviolet;
+}
+.cell5{
+    grid-column-start: 3;
+    grid-column-end: 4;
+    grid-row-start: 2;
+    grid-row-end: 4;
+    grid-area: 2/3/4/4;
+    background-color: red;
+}
+.cell6{
+    grid-column-start:auto;
+    grid-column-end:auto;
+    grid-row-start: 3;
+    grid-row-end: 5;
+    grid-area: 3/auto/5/auto;
+    background-color: grey;
+}
+.cell7{
+    grid-column-start:auto;
+    grid-column-end:auto;
+    grid-row-start:auto;
+    grid-row-end:auto;
+    grid-area:auto;
+    background-color: yellow;
+}
+.cell8{
+    grid-column-start:auto;
+    grid-column-end:auto;
+    grid-row-start:auto;
+    grid-row-end:auto;
+    grid-area:auto;
+    background-color: lightgreen;
+}

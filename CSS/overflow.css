@@ -1,0 +1,33 @@
+/* p{
+    height: 600px;
+    width: 500px;
+    border: 1px solid black;
+    overflow: auto;
+    padding: 10px;
+    text-align: justify;
+} */
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+}
+
+div{
+    overflow: hidden;
+    height: 500px;
+    width: 600px;
+    border: 10px groove brown;
+    outline: 10px groove green;
+    outline-offset: 6px;   
+}
+img{
+    height: inherit;
+    width: inherit;  
+    transition: 4s linear;
+}
+
+img:hover{
+    transform: rotate(360deg) scale(2) ;
+}

@@ -1,0 +1,21 @@
+div{
+    background-color: blue;
+    margin: 10px;
+    color: white;
+    display: inline-block;
+    height: 400px;
+    width: 200px;
+}
+
+span{
+    display: inline-block;
+    height: 400px;
+    width: 200px;
+    margin: 10px;
+    color: white;
+    background-color: blue;
+}
+
+input{
+    display: block;
+}

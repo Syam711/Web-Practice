@@ -1,0 +1,100 @@
+/* body{
+    background-color: yellow;
+}
+
+@media screen and (max-width:500px){
+    *{
+        background-color: blue;
+    }
+}
+
+@media print and (max-width:500px){
+    *{
+        background-color: blue;
+    }
+} 
+
+@media all and (max-width:500px){
+    *{
+        background-color: blue;
+    }
+}
+
+@media screen and (max-width:500px) and (min-width:200px){
+    *{
+        background-color: blue;
+    }
+} */
+
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 99vh;
+}
+
+/* .main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: auto;
+    height: auto;
+}
+
+div{
+    height: 250px;
+    width: 200px;
+    text-wrap: wrap;
+    overflow: auto;
+    margin: 10px;
+}
+
+.div1{
+    background-color: red;
+}
+.div2{
+    background-color: blue;
+}
+.div3{
+    background-color: green;
+}
+.div4{
+    background-color: yellow;
+}
+
+@media screen and (max-width:600px) and (min-width: 400px){
+    .main{
+        flex-wrap: wrap;
+    }
+}
+@media screen and (max-width:400px){
+    .main{
+        flex-direction: column;
+    }
+}  */
+
+
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: auto;
+    height: auto;
+}
+
+table{
+    border: 1px black solid;
+    margin: 10px;
+}
+td{
+    height: 40px;
+    width: 60px;
+    border: 0.5px black solid;
+}
+
+@media screen and (max-width: 450px){
+    .container{
+        flex-direction: column-reverse;
+    }
+}

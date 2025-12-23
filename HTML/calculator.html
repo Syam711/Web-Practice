@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../CSS/calculator.css">
+</head>
+<body>
+    <div class="calculator">
+        <div id="display"></div>
+        <button value="9" class="cell">7</button>
+        <button value="8" class="cell">8</button>
+        <button value="9" class="cell">9</button>
+        <button value="+" class="op">+</button>
+        <button value="4" class="cell">4</button>
+        <button value="5" class="cell">5</button>
+        <button value="6" class="cell">6</button>
+        <button value="-" class="op">-</button>
+        <button value="1" class="cell">1</button>
+        <button value="2" class="cell">2</button>
+        <button value="3" class="cell">3</button>
+        <button value="*" class="op">*</button>
+        <button value="c" class="clear">C</button>
+        <button value="" class="cell">0</button>
+        <button value="=" class="op">=</button>
+        <button value="/" class="op">/</button>
+    </div>
+
+    <script>
+        let s = "";
+        let buttons = document.querySelectorAll("button");
+
+        buttons.forEach(button => {
+            button.addEventListener("click", () => {
+                if (button.value === "c") {
+                    s = ""; 
+                } else {
+                    s += button.value; 
+                }
+
+                let display = document.querySelector("#display");
+                display.innerHTML = s;
+            });
+        });
+
+    </script>
+
+</body>
+</html>

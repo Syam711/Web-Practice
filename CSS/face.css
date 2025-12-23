@@ -1,0 +1,146 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+}
+/* 
+.heart{
+    height: 600px;
+    width: auto;
+}
+.cylinder{
+    background-color: red;
+    height: 270px;
+    width: 150px;
+    border-radius: 150px;
+    transform: rotate(-45deg);
+}
+
+.cylinder:nth-child(2){
+    transform: rotate(45deg);
+    position: relative;
+    left: 90px;
+    top: -270px;
+}
+
+.square{
+    height: 100px;
+    width: 100px;
+    position: relative;
+    background-color: red;
+    transform: rotate(45deg);
+    top: -375px;
+    left: 70px;
+} */
+
+.face{
+    height: 500px;
+    width: 500px;
+    background-color: yellow;
+    border-radius: 100%;
+}
+
+.faces{
+    height: 500px;
+    width: 500px;
+    background-color: orange;
+    border-radius: 100%;
+}
+
+.eyes{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 100px;
+    height: 130px;
+    padding: 0px 90px;
+}
+
+.eye{
+    border: 1px solid black;
+    height: 120px;
+    width: 120px;
+    background-color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    animation: eye 2s linear infinite;
+}
+
+.eyeball{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background-color: black;
+}
+
+.mouth{
+    height: 90px;
+    width: 200px;
+    background-color: black;
+    border-bottom-left-radius: 100px;
+    border-bottom-right-radius: 100px;
+    position: relative;
+    top: 100px;
+    left: 150px;
+}
+
+.tongue{
+    height: 100px;
+    width: 90px;
+    border-top-left-radius: 50px;
+    border-top-right-radius: 50px;
+    background-color: red;
+    transform: rotate(180deg);
+    position: relative;
+    top: 20px;
+    left: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: none;
+    animation: tongue 0.2s ease-in-out;
+}
+
+.line{
+    display: none;
+    transform: rotate(-90deg);
+    font-size: 16px;
+    transition-delay: 1s;
+}
+
+.mouth:hover .tongue{
+    display: flex;
+}
+
+.mouth:hover .tongue .line{
+    display: block;
+}
+
+@keyframes eye{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes tongue{
+    0%{
+        height: 0px;
+    }
+    25%{
+        height: 25px;
+    }
+    50%{
+        height: 50px;
+    }
+    75%{
+        height: 75px;
+    }
+    100%{
+        height: 100px;
+    }
+}

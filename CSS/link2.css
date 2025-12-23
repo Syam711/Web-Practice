@@ -1,0 +1,273 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    font-family: Verdana;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(0, 0, 0);
+    height: 50px;
+    color: white;
+    margin: 0px;
+    padding: 4px 10px;
+}
+
+.logo{
+    border: 2px solid black;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 12px;
+    padding-left: 4px;
+    padding-right: 4px;
+}
+
+.address{
+    border: 2px solid black;
+    border-radius: 4px;
+    width: 200px;
+    height: 40px;
+    font-size: 16px;
+    line-height: 16px;
+    font-weight: bold;
+    padding: 0px 6px;
+}
+.current{
+    font-size: 11px;
+    font-weight: lighter;
+}
+
+.search-bar{
+    border: 2px solid black;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+}
+
+.search{
+    margin: 0;
+    width: 600px;
+    font-size: 16px;
+    padding: 8px;
+}
+
+.search-bar:hover{
+    border: 3px solid orange;
+    border-radius: 4px;
+}
+
+input:focus{
+    outline:none;
+}
+
+#options{
+    color: rgba(21, 17, 17, 0.324);
+    margin: 0;
+    height: 38px;
+    width: 100px;
+    font-weight: lighter;
+    text-align: center;
+    font-size: 15px;
+}
+
+.sign-in{
+    height: 40px;
+    width: 120px;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 0px 4px;
+    border: 2px solid black;
+    border-radius: 4px;
+}
+
+.greet{
+    font-size: 12px;
+    font-weight: lighter;
+}
+
+.orders{
+    border: 2px solid black;
+    border-radius: 4px;
+    height: 40px;
+    width: 70px;
+    font-size: 14px;
+    padding: 4px;
+}
+
+.cart{
+    border: 2px solid black;
+    border-radius: 4px;
+    height: 40px;
+    padding: 0px 10px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo:hover, .orders:hover, .sign-in:hover, .cart:hover, .address:hover{
+    border: 2px solid white;
+    border-radius: 4px;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+
+.picture{
+    width: 38%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content{
+    width: 80%;
+    margin-right:25px;
+    font-size: 16px;
+}
+
+.title{
+    font-size: 24px;
+    font-weight: 500;
+}
+a{
+    text-decoration: none;
+    font-size: 13px;
+    color:rgb(65, 128, 244);
+}
+
+a:hover, .total-ratings:hover{
+    text-decoration: underline;
+    color: black;
+}
+
+.ratings{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 200px;
+    font-size: 13px;
+}
+
+.total-ratings{
+    color: rgb(65, 128, 244);
+}
+
+.choice{
+    background-color: black;
+    color: white;
+    width: 100px;
+    font-size: 11px;
+    padding: 2px 4px;
+    text-align: center;
+    border-radius: 5px;
+}
+
+.past{
+    font-size: 12px;
+}
+
+.price{
+    font-size: 24px;
+}
+
+.discount{
+    color: red;
+}
+
+.price sup{
+    font-size: 15px;
+}
+
+.original{
+    font-variant: small-caps;
+    color: rgb(80, 78, 78);
+    font-size: 13px;
+    padding: 4px;
+}
+
+.emi{
+    margin-top: 5px;
+    font-size: 14px;
+}
+
+.details{
+    margin: 8px 0px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+
+.features{
+    font-weight: 600;
+    font-size: 14px;
+    width: 300px;
+}
+
+.checkout{
+    border: 1px solid grey;
+    border-radius: 10px;
+    font-size: 13px;
+    height: 600px;
+}
+
+.exchange{
+    border-bottom: 1px grey solid;
+    padding: 20px;
+    line-height: 15px;
+    background-color: rgb(232, 232, 232);
+    border-radius: 10px;
+}
+
+.off{
+    color: brown;
+    font-weight: bold;
+}
+
+.no-exchange{
+    padding: 20px;
+    line-height: 15px;
+}
+
+.no-exchange .price{
+    color: brown;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.no-exchange .price del{
+    color: grey;
+}
+
+.shipping{
+    padding: 20px;
+}
+
+button{
+    width: 200px;
+    height: 35px;
+    margin: 4px 15px;
+    padding: 4px;
+    text-align: center;
+    font-size: 16px;
+    border: none;
+    border-radius: 50px;
+}
+
+button:first-of-type{
+    background-color: rgb(244, 200, 118);
+}
+button:nth-of-type(2){
+    background: orange;
+
+}

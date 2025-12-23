@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables</title>
+    <style>
+        .one table{
+            border: 2px solid black;
+            box-shadow: 0 0 2px rgba(0,0,0,0.5);
+        }
+        .one td{
+            border:None;
+            box-shadow: 0 0 2px rgba(0,0,0,0.5);
+        }
+    </style>
+</head>
+<body>
+    <!-- <table style="text-align: center;" border="2" align="center" height="200" width="300" cellspacing="0" cellpadding="15" bgColor="Yellow">
+        <caption>Details Table</caption>
+        <colgroup>
+            <col bgColor="#7853" span="2">
+            <col bgColor="Red">
+        </colgroup>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Ph. No</th>
+            <th>Amount</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Syam</td>
+            <td>123</td>
+            <td rowspan="2">8000</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>Kumar</td>
+            <td>456</td>
+        </tr>
+        <tr>
+            <td>3</td>
+            <td>Mobile</td>
+            <td>789</td>
+            <td>1500</td>
+        </tr>
+        <tr>
+            <th colspan="4">Total Amount = 9500</th>
+        </tr>
+    </table>
+-->
+
+    <table height="200" width="300" cellspacing="0" border="2">
+        <tr>
+            <td colspan="2"></td>
+            <td></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td rowspan="2"></td>
+            <td></td>
+            <td colspan="2"></td>
+        </tr>
+        <tr>
+            <td colspan="2"></td>
+            <td></td>
+        </tr>
+    </table>
+
+    <table style="margin:50px;text-align: center;"  height="300" width="400" cellspacing="1" border="1">
+        <tr>
+            <td colspan="2">Cell 1</td>
+            <td>Cell 2</td>
+            <td>Cell 3</td>
+        </tr>
+        <tr>
+            <td rowspan="4">Cell 4</td>
+            <td>Cell 5</td>
+            <td>Cell 6</td>
+            <td>Cell 7</td>
+        </tr>
+        <tr>
+            <td colspan="3">Cell 8</td>
+        </tr>
+        <tr>
+            <td>Cell 9</td>
+            <td colspan="2">Cell 10</td>
+        </tr>
+    </table> -->
+    <div class="one">
+    <table width="600" height="600" align="center" cellspacing="0">
+        <tr>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+        </tr>
+        <tr>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+        </tr>
+        <tr>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+        </tr>
+        <tr>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+        </tr>
+        <tr>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+            <td bgColor="Black"></td>
+            <td></td>
+        </tr>
+    </table>
+    </div>
+
+    <br><br>
+
+    <table border="1" width="900" height="400" align="center" cellspacing="0" cellpadding="15">
+        <thead>
+            <th><strong>Day/Period</strong></th>
+            <th><strong>I<br>09:30-<br>10:20</strong></th>
+            <th><strong>II<br>10:20-<br>11:10</strong></th>
+            <th><strong>III<br>11:10-<br>12:00</strong></th>
+            <th><strong>12:00-<br>12:40</strong></th>
+            <th><strong>IV<br>12:40-<br>01:30</strong></th>
+            <th><strong>V<br>1:30-<br>2:20</strong></th>
+            <th><strong>VI<br>2:20-<br>3:10</strong></th>
+            <th><strong>VII<br>3:10-<br>4:00</strong></th>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Monday</td>
+                <td>Eng</td>
+                <td>Mat</td>
+                <td>Che</td>
+                <td rowspan="5">LUNCH</td>
+                <td colspan="3">LAB</td>
+                <td>Phy</td>
+            </tr>
+            <tr>
+                <td>Tuesday</td>
+                <td colspan="3">LAB</td>
+                <td>Eng</td>
+                <td>Che</td>
+                <td>Mat</td>
+                <td>SPORTS</td>
+            </tr>
+            <tr>
+                <td>Wednesday</td>
+                <td>Mat</td>
+                <td>Phy</td>
+                <td>Eng</td>
+                <td>Che</td>
+                <td colspan="3">LIBRARY</td>
+            </tr>
+            <tr>
+                <td>Thursday</td>
+                <td>Phy</td>
+                <td>Eng</td>
+                <td>Che</td>
+                <td colspan="3">LAB</td>
+                <td>Mat</td>
+            </tr>
+            <tr>
+                <td>Friday</td>
+                <td>Phy</td>
+                <td>Eng</td>
+                <td>Che</td>
+                <td colspan="3">LAB</td>
+                <td>Mat</td>
+            </tr>
+        </tbody>
+    </table>
+    <br><br><br><br><br><br><br><br><br>
+</body>
+</html>

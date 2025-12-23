@@ -1,0 +1,74 @@
+/* div{
+    height: 300px;
+    width: 200px;
+    background-color: red;
+    animation-name: tmp;
+    animation-duration: 3s;
+    animation-timing-function: ease;
+    animation-iteration-count: infinite;
+    animation-delay: 2s;
+    transition: 3s 2s ease;
+    position: absolute;
+    left: 500px;
+    top: 300px;
+}
+
+@keyframes tmp{
+    0%{
+        transform: rotate(180deg);
+    }
+    100%{
+        transform: scale(2);
+    }
+} */
+
+div{
+    height: 150px;
+    width: 100px;
+    animation: tmp 4s linear infinite;
+    position: absolute;
+}
+
+.div1{
+    background-color: aqua;
+    animation-delay: 1s;
+}
+.div2{
+    background-color: red;
+    animation-delay: 2s;
+}
+.div3{
+    background-color: green;
+    animation-delay: 3s;
+}
+.div4{
+    background-color: yellow;
+    animation-delay: 4s;
+}
+
+@keyframes tmp{
+    0%{
+        left: 0px;
+        top: 0px;
+    }
+    25%{
+        left: 500px;
+        top: 0px;
+        background-color: red;
+    }
+    50%{
+        left: 500px;
+        top: 400px;
+        background-color: green;
+    }
+    75%{
+        left: 0px;
+        top: 400px;
+        background-color: yellow;
+    }
+    100%{
+        left: 0px;
+        top: 0px;
+    }
+}
+

@@ -1,0 +1,5 @@
+@import url('./link1.css');
+@import url('./link2.css');
+h1{
+    background-color: red;
+}

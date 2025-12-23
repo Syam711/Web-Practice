@@ -1,0 +1,53 @@
+div{
+    height: 500px;
+    width : 400px;
+    margin-left: 500px;
+    margin-top: 100px;
+    background-color: aqua;
+    border-style: solid;
+    border-color: red;
+    border-width: 10px;
+
+    border-top-style : dashed;
+    border-top-width: 4px;
+    border-top-color: green;
+
+    border-top: dashed 4px green;
+
+    border: dotted 2px black;
+
+    border-style: dotted dashed;
+    border-style: dotted dashed double;
+    border-style: dotted dashed double solid;
+
+    border-radius: 5px;
+    border-radius: 10px 20px;
+    border-radius: 10px 20px 5px;
+    border-radius: 5px 6px 7px 8px;
+}
+
+#circle{
+    height:500px;
+    width:500px;
+    border-radius: 100%;
+}
+
+#square{
+    height:500px;
+    width:500px;
+}
+
+#elipse{
+    height: 300px;
+    width: 500px;
+    border-radius: 50%;
+}
+
+#triangle{
+    height: 0px;
+    width: 0px;
+    background-color: none;
+    border-top: 50px solid transparent;
+    border-right: 100px solid blue;
+    border-bottom: 50px solid transparent;
+}

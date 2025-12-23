@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+/* p{
+    margin: 100px 500px;
+    padding: 20px;
+    border: solid 3px black;
+    text-align: justify;
+    text-indent: 100px;
+    box-sizing : content-box;
+}
+
+p::first-letter{
+    font-size: 20px;
+    color: red;
+}  */
+
+
+div{
+    height: 500px;
+    width : 450px;
+    margin: 100px auto;
+    text-align: center;
+    font-size: 25px;
+    background-color: rgb(238, 223, 225);
+    background-image: linear-gradient(-45deg, rgb(228, 92, 114), rgb(208, 191, 194), rgb(208, 191, 194),rgb(208, 191, 194),rgb(208, 191, 194),rgb(222, 125, 141));
+    font-variant: small-caps;
+    font-style: oblique 50deg;
+    font-family: 'Pacifico', cursive;
+    padding-top: 60px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 50px 0px;
+    box-shadow: 2px 2px 20px 5px black;
+}
+
+.top{
+    font-size: 15px;
+    font-family: cursive;
+    font-weight: bold;
+}
+
+.bottom{
+    font-size: 21px;
+}
+
+.main{
+    font-size: 30px;
+}
+
+.hide{
+    font-variant: normal;
+    font-style: italic 50deg;
+    font-family: fantasy;
+    font-size: 8px;
+}
+

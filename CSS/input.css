@@ -1,0 +1,33 @@
+input{
+    height: 80px;
+    width: 300px;
+    font-size: 30px;
+    padding: 20px;
+    transition: 2s ease;
+}
+
+span{
+    display: none;
+    background-color: white;
+    color: black;
+    font-size: 2px;
+    position: absolute;
+    transition: 1s ease;
+    left: 20px;
+    top: 0px;
+}
+
+input:focus{
+    height: 50px;
+    width: 300px;
+    font-size: 20px;
+    padding: 10px;
+    outline: 2px black solid;
+    border: none;
+}
+input:focus + span{
+    left: 20px;
+    top: 0px;
+    display: block;
+    font-size: 18px;
+}
